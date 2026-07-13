@@ -1,0 +1,88 @@
+.heroBand {
+  padding: 44px 0 40px;
+  color: var(--cream);
+}
+
+.breadcrumb {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #cddcd4;
+  margin-bottom: 16px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.breadcrumb a:hover {
+  color: var(--gold);
+}
+
+.title {
+  font-style: italic;
+  color: var(--cream);
+  font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+  max-width: 32ch;
+  margin-bottom: 12px;
+}
+
+.meta {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: #c4d4cc;
+}
+
+.articleWrap {
+  padding: 48px 0 80px;
+  display: flex;
+  justify-content: center;
+}
+
+.article {
+  max-width: 720px;
+  width: 100%;
+}
+
+.prose h2 {
+  font-style: italic;
+  font-size: 1.5rem;
+  margin: 32px 0 14px;
+}
+
+.prose h3 {
+  font-size: 1.15rem;
+  margin: 24px 0 10px;
+}
+
+.prose p {
+  margin-bottom: 16px;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.prose ul,
+.prose ol {
+  margin: 0 0 16px 20px;
+  list-style: disc;
+  color: var(--text);
+}
+
+.prose ol {
+  list-style: decimal;
+}
+
+.prose li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.prose a {
+  color: var(--clay);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.prose strong {
+  font-weight: 700;
+}

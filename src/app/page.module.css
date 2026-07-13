@@ -1,0 +1,154 @@
+.hero {
+  background: linear-gradient(160deg, var(--ink) 0%, #0c211d 100%);
+  color: var(--cream);
+  padding: 72px 0 56px;
+}
+
+.heroInner {
+  max-width: 720px;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  color: var(--gold);
+  font-weight: 700;
+  margin-bottom: 18px;
+  display: inline-block;
+}
+
+.headline {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 600;
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  line-height: 1.1;
+  color: var(--cream);
+  margin-bottom: 20px;
+}
+
+.subcopy {
+  font-size: 1.1rem;
+  color: #c4d4cc;
+  max-width: 56ch;
+}
+
+.trustStrip {
+  margin-top: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: #b7c9bf;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.trustStrip strong {
+  color: var(--gold);
+  display: block;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.1rem;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.grid3 {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: 1fr;
+  margin-top: 40px;
+}
+
+.sectionHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.viewAll {
+  font-weight: 700;
+  color: var(--clay);
+  white-space: nowrap;
+}
+
+.whyGrid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr;
+  margin-top: 40px;
+}
+
+.whyCard {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  padding: 28px 22px;
+  box-shadow: var(--shadow-card);
+}
+
+.whyNumber {
+  font-family: var(--font-mono);
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.whyCard h3 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.whyCard p {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.enquirySection {
+  display: grid;
+  gap: 40px;
+  grid-template-columns: 1fr;
+  align-items: start;
+}
+
+.enquiryCopy {
+  max-width: 42ch;
+}
+
+.enquiryFormWrap {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  box-shadow: var(--shadow-card);
+}
+
+@media (min-width: 700px) {
+  .grid3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .whyGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .grid3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .whyGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .enquirySection {
+    grid-template-columns: 1fr 1fr;
+  }
+}

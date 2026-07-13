@@ -1,0 +1,55 @@
+.timeline {
+  position: relative;
+  padding-left: 32px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: var(--cream-dark);
+}
+
+.day {
+  position: relative;
+  padding-bottom: 32px;
+}
+
+.day:last-child {
+  padding-bottom: 0;
+}
+
+.dot {
+  position: absolute;
+  left: -32px;
+  top: 4px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 3px solid var(--cream);
+  box-shadow: 0 0 0 2px var(--gold);
+}
+
+.label {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  color: var(--clay);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.title {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.desc {
+  color: var(--muted);
+  font-size: 0.95rem;
+}

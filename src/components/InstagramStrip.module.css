@@ -1,0 +1,16 @@
+.wrap {
+  text-align: center;
+}
+
+.fallback {
+  margin-top: 32px;
+  padding: 48px 24px;
+  background: var(--white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.fallback p {
+  color: var(--muted);
+  margin-bottom: 16px;
+}

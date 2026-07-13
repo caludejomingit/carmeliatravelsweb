@@ -1,0 +1,43 @@
+.float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--whatsapp);
+  color: var(--white);
+  padding: 14px 20px 14px 14px;
+  border-radius: 999px;
+  box-shadow: var(--shadow-float);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.float:hover {
+  background: var(--whatsapp-dark);
+  transform: translateY(-2px);
+}
+
+.icon {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+}
+
+.label {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .label {
+    display: none;
+  }
+
+  .float {
+    padding: 14px;
+  }
+}

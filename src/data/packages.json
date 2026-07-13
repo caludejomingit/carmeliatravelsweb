@@ -1,0 +1,694 @@
+[
+  {
+    "slug": "munnar-hills-escape",
+    "name": "Munnar Hills Escape",
+    "location": "Munnar, Kerala",
+    "tag": "Bestseller",
+    "destinationCategory": "kerala",
+    "tripTypes": ["honeymoon", "family"],
+    "durationDays": 4,
+    "durationNights": 3,
+    "durationBucket": "4-5",
+    "price": 14999,
+    "priceIsFrom": true,
+    "priceUnit": "per person",
+    "budgetBucket": "under-15k",
+    "stayType": "3-star resort with valley view",
+    "transport": "Private AC cab, Kochi pickup/drop",
+    "meals": "Daily breakfast + 2 dinners",
+    "groupSize": "2 to 12 travellers",
+    "shortDescription": "Tea gardens, misty viewpoints and a slower pace — our most-booked Kerala hill trip.",
+    "inclusions": [
+      "3 nights hotel stay",
+      "Private AC cab for all transfers and sightseeing",
+      "Daily breakfast and 2 dinners",
+      "Tea museum and Eravikulam National Park entry",
+      "All applicable taxes"
+    ],
+    "exclusions": [
+      "Lunches",
+      "Personal expenses and tips",
+      "Anything not mentioned in inclusions"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Kochi to Munnar",
+        "description": "Pickup from Kochi (airport/railway station/your hotel) and drive up to Munnar, stopping at Cheeyappara and Valara waterfalls on the way. Evening at leisure in the hills."
+      },
+      {
+        "day": 2,
+        "title": "Tea gardens and Eravikulam",
+        "description": "Visit the Tea Museum, Eravikulam National Park (home to the Nilgiri Tahr) and Mattupetty Dam. Afternoon free for a short walk through the tea estates."
+      },
+      {
+        "day": 3,
+        "title": "Top Station and local markets",
+        "description": "Drive to Top Station for panoramic Western Ghats views, then Kundala Lake for boating. Evening browsing Munnar's spice and tea markets."
+      },
+      {
+        "day": 4,
+        "title": "Munnar to Kochi",
+        "description": "Checkout after breakfast and drive back to Kochi with a stop for photos at a scenic viewpoint. Drop at airport/railway station."
+      }
+    ],
+    "gallery": [
+      { "gradient": "hills", "caption": "Tea gardens at sunrise" },
+      { "gradient": "hills", "caption": "Eravikulam viewpoint" },
+      { "gradient": "wildlife", "caption": "Nilgiri Tahr sighting" },
+      { "gradient": "hills", "caption": "Kundala Lake" }
+    ],
+    "gradient": "hills",
+    "relatedPosts": ["best-time-to-visit-munnar", "kochi-airport-to-munnar-drive"]
+  },
+  {
+    "slug": "alleppey-backwater-bliss",
+    "name": "Alleppey Backwater Bliss",
+    "location": "Alleppey, Kerala",
+    "tag": "Honeymoon",
+    "destinationCategory": "kerala",
+    "tripTypes": ["honeymoon"],
+    "durationDays": 2,
+    "durationNights": 1,
+    "durationBucket": "2-3",
+    "price": 12999,
+    "priceIsFrom": true,
+    "priceUnit": "per couple",
+    "budgetBucket": "under-15k",
+    "stayType": "Premium AC houseboat, private deck",
+    "transport": "Private cab to/from Alleppey jetty",
+    "meals": "All meals on board (breakfast, lunch, dinner, evening tea)",
+    "groupSize": "Couples only (1 houseboat)",
+    "shortDescription": "A private houseboat drifting through the backwaters — the trip most of our honeymoon couples ask for by name.",
+    "inclusions": [
+      "1 night on a premium AC houseboat",
+      "All meals on board",
+      "Private cab from Kochi to the jetty and back",
+      "Sunset cruise through the backwaters",
+      "Welcome drink and fruit basket"
+    ],
+    "exclusions": [
+      "Alcoholic beverages",
+      "Personal expenses",
+      "Anything not mentioned in inclusions"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Check-in and backwater cruise",
+        "description": "Board your private houseboat by noon at Alleppey jetty. Cruise through narrow backwater canals and paddy fields, with lunch served fresh on board. Watch the sunset over Vembanad Lake before anchoring for the night."
+      },
+      {
+        "day": 2,
+        "title": "Morning on the water, drop back",
+        "description": "Wake up to backwater views, enjoy breakfast on the deck, and disembark by 9 AM. Private cab drops you back in Kochi or your next destination."
+      }
+    ],
+    "gallery": [
+      { "gradient": "backwaters", "caption": "Houseboat at sunset" },
+      { "gradient": "backwaters", "caption": "Private deck dining" },
+      { "gradient": "backwaters", "caption": "Backwater canals" }
+    ],
+    "gradient": "backwaters",
+    "relatedPosts": [
+      "alleppey-houseboat-whats-actually-included",
+      "kerala-honeymoon-hills-or-backwaters"
+    ]
+  },
+  {
+    "slug": "munnar-alleppey-combo",
+    "name": "Munnar & Alleppey Combo",
+    "location": "Munnar + Alleppey, Kerala",
+    "tag": "Bestseller",
+    "destinationCategory": "kerala",
+    "tripTypes": ["honeymoon", "family"],
+    "durationDays": 5,
+    "durationNights": 4,
+    "durationBucket": "4-5",
+    "price": 24999,
+    "priceIsFrom": true,
+    "priceUnit": "per person",
+    "budgetBucket": "15-30k",
+    "stayType": "Resort in Munnar + 1 night premium houseboat",
+    "transport": "Private AC cab throughout",
+    "meals": "Daily breakfast + all meals on houseboat",
+    "groupSize": "2 to 10 travellers",
+    "shortDescription": "Hills first, then backwaters — the classic Kerala pairing, done at an easy pace over 5 days.",
+    "inclusions": [
+      "3 nights resort in Munnar, 1 night houseboat in Alleppey",
+      "Private AC cab for the entire trip",
+      "Daily breakfast, all meals on the houseboat",
+      "Munnar sightseeing (tea museum, Eravikulam, Top Station)",
+      "Backwater sunset cruise"
+    ],
+    "exclusions": [
+      "Lunches and dinners in Munnar",
+      "Personal expenses and tips",
+      "Entry tickets not listed in itinerary"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Kochi to Munnar",
+        "description": "Scenic drive up through the Western Ghats with waterfall stops. Check in and relax at your resort."
+      },
+      {
+        "day": 2,
+        "title": "Munnar sightseeing",
+        "description": "Tea Museum, Eravikulam National Park, Mattupetty Dam and a walk through the tea estates."
+      },
+      {
+        "day": 3,
+        "title": "Top Station, then onward to Alleppey",
+        "description": "Morning at Top Station for the views, then a long scenic drive down to Alleppey. Check in to your houseboat by evening."
+      },
+      {
+        "day": 4,
+        "title": "Backwater cruise",
+        "description": "Full day cruising the backwaters and paddy fields, with all meals served on board. Anchor for the night on the lake."
+      },
+      {
+        "day": 5,
+        "title": "Alleppey to Kochi",
+        "description": "Disembark after breakfast and drive back to Kochi for your onward journey."
+      }
+    ],
+    "gallery": [
+      { "gradient": "hills", "caption": "Tea estates, Munnar" },
+      { "gradient": "backwaters", "caption": "Houseboat, Alleppey" },
+      { "gradient": "hills", "caption": "Western Ghats drive" },
+      { "gradient": "backwaters", "caption": "Sunset cruise" }
+    ],
+    "gradient": "hills",
+    "relatedPosts": ["kerala-honeymoon-hills-or-backwaters", "best-time-to-visit-munnar"]
+  },
+  {
+    "slug": "kerala-grand-circuit",
+    "name": "Kerala Grand Circuit",
+    "location": "Munnar, Thekkady, Alleppey & Kovalam",
+    "tag": "Family Favourite",
+    "destinationCategory": "kerala",
+    "tripTypes": ["family", "group"],
+    "durationDays": 7,
+    "durationNights": 6,
+    "durationBucket": "6-plus",
+    "price": 32999,
+    "priceIsFrom": true,
+    "priceUnit": "per person",
+    "budgetBucket": "30k-plus",
+    "stayType": "3-star hotels + 1 night houseboat",
+    "transport": "Private AC cab throughout",
+    "meals": "Daily breakfast + all meals on houseboat",
+    "groupSize": "4 to 15 travellers",
+    "shortDescription": "The full Kerala story — hills, spice forests, backwaters and beach — over a comfortable week.",
+    "inclusions": [
+      "6 nights across Munnar, Thekkady, Alleppey and Kovalam",
+      "Private AC cab for the entire circuit",
+      "Daily breakfast, all meals on houseboat",
+      "Periyar Wildlife Sanctuary boating",
+      "Kovalam beach evening at leisure"
+    ],
+    "exclusions": [
+      "Lunches and dinners outside the houseboat",
+      "Spice plantation tour tickets",
+      "Personal expenses and tips"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Kochi to Munnar",
+        "description": "Drive up to Munnar via the waterfall route. Evening at leisure."
+      },
+      {
+        "day": 2,
+        "title": "Munnar sightseeing",
+        "description": "Tea Museum, Eravikulam National Park and Mattupetty Dam."
+      },
+      {
+        "day": 3,
+        "title": "Munnar to Thekkady",
+        "description": "Drive to Thekkady through spice plantation country. Optional evening spice garden walk."
+      },
+      {
+        "day": 4,
+        "title": "Periyar Wildlife Sanctuary",
+        "description": "Morning boating on Periyar Lake spotting elephants and birdlife, then drive to Alleppey and board your houseboat."
+      },
+      {
+        "day": 5,
+        "title": "Backwater cruise to Kovalam",
+        "description": "Morning backwater cruise, disembark by noon and drive to Kovalam for a beach evening."
+      },
+      {
+        "day": 6,
+        "title": "Kovalam beach day",
+        "description": "Full day free at Kovalam beach — swim, relax, or book an optional Ayurvedic massage."
+      },
+      {
+        "day": 7,
+        "title": "Kovalam to Kochi/Trivandrum",
+        "description": "Checkout after breakfast and transfer to Trivandrum airport or drive back to Kochi."
+      }
+    ],
+    "gallery": [
+      { "gradient": "hills", "caption": "Munnar tea estates" },
+      { "gradient": "wildlife", "caption": "Periyar boating" },
+      { "gradient": "backwaters", "caption": "Alleppey houseboat" },
+      { "gradient": "beach", "caption": "Kovalam beach" }
+    ],
+    "gradient": "wildlife",
+    "relatedPosts": ["best-time-to-visit-munnar", "alleppey-houseboat-whats-actually-included"]
+  },
+  {
+    "slug": "wayanad-wilderness",
+    "name": "Wayanad Wilderness",
+    "location": "Wayanad, Kerala",
+    "tag": "Adventure",
+    "destinationCategory": "kerala",
+    "tripTypes": ["adventure", "family"],
+    "durationDays": 3,
+    "durationNights": 2,
+    "durationBucket": "2-3",
+    "price": 11499,
+    "priceIsFrom": true,
+    "priceUnit": "per person",
+    "budgetBucket": "under-15k",
+    "stayType": "Plantation-stay resort",
+    "transport": "Private AC cab, Kochi/Kozhikode pickup",
+    "meals": "Daily breakfast + 1 dinner",
+    "groupSize": "2 to 12 travellers",
+    "shortDescription": "Trekking, caves and waterfalls in Kerala's greenest district — built for people who'd rather hike than sightsee.",
+    "inclusions": [
+      "2 nights plantation-stay resort",
+      "Private AC cab for all transfers",
+      "Daily breakfast and 1 dinner",
+      "Edakkal Caves and Chembra Peak trek guide",
+      "Soochipara waterfall entry"
+    ],
+    "exclusions": [
+      "Trekking gear rental",
+      "Lunches",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival and Edakkal Caves",
+        "description": "Arrive in Wayanad, check in, and spend the afternoon exploring the prehistoric Edakkal Caves and their rock carvings."
+      },
+      {
+        "day": 2,
+        "title": "Chembra Peak trek",
+        "description": "Full-day guided trek to Chembra Peak, including the heart-shaped lake. Evening bonfire at the resort."
+      },
+      {
+        "day": 3,
+        "title": "Soochipara Falls and departure",
+        "description": "Morning visit to Soochipara waterfall for a swim, then checkout and drive back."
+      }
+    ],
+    "gallery": [
+      { "gradient": "wildlife", "caption": "Chembra Peak trail" },
+      { "gradient": "hills", "caption": "Edakkal Caves" },
+      { "gradient": "wildlife", "caption": "Soochipara Falls" }
+    ],
+    "gradient": "wildlife",
+    "relatedPosts": []
+  },
+  {
+    "slug": "thekkady-wildlife-trail",
+    "name": "Thekkady Wildlife Trail",
+    "location": "Thekkady, Kerala",
+    "tag": "Family",
+    "destinationCategory": "kerala",
+    "tripTypes": ["family", "adventure"],
+    "durationDays": 2,
+    "durationNights": 1,
+    "durationBucket": "2-3",
+    "price": 8999,
+    "priceIsFrom": true,
+    "priceUnit": "per person",
+    "budgetBucket": "under-15k",
+    "stayType": "Budget-friendly resort near the sanctuary",
+    "transport": "Private AC cab, Kochi pickup/drop",
+    "meals": "Daily breakfast",
+    "groupSize": "2 to 15 travellers",
+    "shortDescription": "A quick, easy weekend trip into spice country and the Periyar forests — good for a short family break.",
+    "inclusions": [
+      "1 night resort stay",
+      "Private AC cab for transfers",
+      "Daily breakfast",
+      "Periyar Lake boating",
+      "Guided spice plantation walk"
+    ],
+    "exclusions": [
+      "Lunches and dinners",
+      "Optional bamboo rafting/tribal trek add-ons",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Kochi to Thekkady",
+        "description": "Drive through spice plantation towns, check in, and take a guided spice garden walk in the evening."
+      },
+      {
+        "day": 2,
+        "title": "Periyar boating and departure",
+        "description": "Morning boat ride on Periyar Lake to spot wildlife, then checkout and drive back to Kochi."
+      }
+    ],
+    "gallery": [
+      { "gradient": "wildlife", "caption": "Periyar Lake" },
+      { "gradient": "hills", "caption": "Spice plantation walk" }
+    ],
+    "gradient": "wildlife",
+    "relatedPosts": []
+  },
+  {
+    "slug": "sabarimala-pilgrimage",
+    "name": "Sabarimala Pilgrimage Package",
+    "location": "Sabarimala, Kerala",
+    "tag": "Pilgrimage",
+    "destinationCategory": "kerala",
+    "tripTypes": ["pilgrimage"],
+    "durationDays": 3,
+    "durationNights": 2,
+    "durationBucket": "2-3",
+    "price": 6999,
+    "priceIsFrom": true,
+    "priceUnit": "per person",
+    "budgetBucket": "under-15k",
+    "stayType": "Simple lodge near base camp",
+    "transport": "Private cab to Pamba/Nilakkal + trek support",
+    "meals": "Breakfast and dinner (vegetarian)",
+    "groupSize": "1 to 20 travellers, group discounts available",
+    "shortDescription": "A practically organised trip for first-time and repeat pilgrims — transport, stay and trek support handled.",
+    "inclusions": [
+      "2 nights lodge stay near base camp",
+      "Private cab to Pamba/Nilakkal",
+      "Vegetarian breakfast and dinner",
+      "Local guide for the trek to the temple",
+      "Guidance on Irumudi and ritual requirements"
+    ],
+    "exclusions": [
+      "Irumudi kettu items",
+      "Palki/doli charges if opted",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Kochi to Pamba/Nilakkal",
+        "description": "Early morning pickup from Kochi and drive to Pamba (or Nilakkal, depending on season and traffic restrictions). Check in and rest ahead of the trek."
+      },
+      {
+        "day": 2,
+        "title": "Trek to Sabarimala and darshan",
+        "description": "Guided trek to the Sannidhanam, darshan at the temple, and return to base for the night."
+      },
+      {
+        "day": 3,
+        "title": "Return to Kochi",
+        "description": "Morning checkout and drive back to Kochi, with drop at your hotel, railway station or airport."
+      }
+    ],
+    "gallery": [
+      { "gradient": "temple", "caption": "Sannidhanam approach" },
+      { "gradient": "hills", "caption": "Forest trek path" }
+    ],
+    "gradient": "temple",
+    "relatedPosts": ["sabarimala-pilgrimage-a-practical-first-timers-guide"]
+  },
+  {
+    "slug": "south-india-temple-trail",
+    "name": "South India Temple Trail",
+    "location": "Madurai, Rameswaram & Kanyakumari",
+    "tag": "Pilgrimage",
+    "destinationCategory": "south-india",
+    "tripTypes": ["pilgrimage", "group"],
+    "durationDays": 6,
+    "durationNights": 5,
+    "durationBucket": "6-plus",
+    "price": 19999,
+    "priceIsFrom": true,
+    "priceUnit": "per person",
+    "budgetBucket": "15-30k",
+    "stayType": "3-star hotels near temple towns",
+    "transport": "Private AC cab throughout",
+    "meals": "Daily breakfast + dinner",
+    "groupSize": "4 to 20 travellers",
+    "shortDescription": "Meenakshi Temple, the Rameswaram causeway and India's southern tip, covered at temple-visit pace, not tourist-rush pace.",
+    "inclusions": [
+      "5 nights across Madurai, Rameswaram and Kanyakumari",
+      "Private AC cab for the entire trip",
+      "Daily breakfast and dinner",
+      "Temple darshan assistance at each stop",
+      "Sunset point visit at Kanyakumari"
+    ],
+    "exclusions": [
+      "Lunches",
+      "Special darshan/seva tickets",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Kochi to Madurai",
+        "description": "Drive to Madurai and check in. Evening darshan at the Meenakshi Amman Temple."
+      },
+      {
+        "day": 2,
+        "title": "Madurai sightseeing",
+        "description": "Morning temple rituals, Thirumalai Nayakkar Palace, and local market visit."
+      },
+      {
+        "day": 3,
+        "title": "Madurai to Rameswaram",
+        "description": "Drive to Rameswaram, check in, and evening darshan at the Ramanathaswamy Temple."
+      },
+      {
+        "day": 4,
+        "title": "Rameswaram to Dhanushkodi",
+        "description": "Morning visit to Dhanushkodi's ghost town and the land's end, then drive towards Kanyakumari."
+      },
+      {
+        "day": 5,
+        "title": "Kanyakumari",
+        "description": "Visit the Kumari Amman Temple, Vivekananda Rock Memorial and watch the sunset from the southern tip."
+      },
+      {
+        "day": 6,
+        "title": "Kanyakumari to Kochi",
+        "description": "Checkout after breakfast and drive back to Kochi."
+      }
+    ],
+    "gallery": [
+      { "gradient": "temple", "caption": "Meenakshi Temple towers" },
+      { "gradient": "beach", "caption": "Rameswaram causeway" },
+      { "gradient": "beach", "caption": "Kanyakumari sunset" }
+    ],
+    "gradient": "temple",
+    "relatedPosts": []
+  },
+  {
+    "slug": "ooty-kodaikanal-hill-getaway",
+    "name": "Ooty & Kodaikanal Hill Getaway",
+    "location": "Ooty & Kodaikanal, Tamil Nadu",
+    "tag": "Family",
+    "destinationCategory": "south-india",
+    "tripTypes": ["family", "honeymoon"],
+    "durationDays": 5,
+    "durationNights": 4,
+    "durationBucket": "4-5",
+    "price": 17999,
+    "priceIsFrom": true,
+    "priceUnit": "per person",
+    "budgetBucket": "15-30k",
+    "stayType": "3-star hill resorts",
+    "transport": "Private AC cab throughout",
+    "meals": "Daily breakfast",
+    "groupSize": "2 to 12 travellers",
+    "shortDescription": "Two of South India's classic hill stations back to back — lakes, gardens and toy-train views.",
+    "inclusions": [
+      "4 nights across Ooty and Kodaikanal",
+      "Private AC cab for the entire trip",
+      "Daily breakfast",
+      "Ooty Lake boating and Botanical Garden entry",
+      "Kodaikanal Lake and Coaker's Walk"
+    ],
+    "exclusions": [
+      "Lunches and dinners",
+      "Toy train tickets",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Kochi to Ooty",
+        "description": "Long scenic drive through the Nilgiri hills. Check in and rest."
+      },
+      {
+        "day": 2,
+        "title": "Ooty sightseeing",
+        "description": "Botanical Garden, Ooty Lake boating and the Rose Garden."
+      },
+      {
+        "day": 3,
+        "title": "Ooty to Kodaikanal",
+        "description": "Drive to Kodaikanal via Coimbatore, checking in by evening."
+      },
+      {
+        "day": 4,
+        "title": "Kodaikanal sightseeing",
+        "description": "Kodaikanal Lake, Coaker's Walk, Pillar Rocks and Bryant Park."
+      },
+      {
+        "day": 5,
+        "title": "Kodaikanal to Kochi",
+        "description": "Checkout after breakfast and drive back to Kochi."
+      }
+    ],
+    "gallery": [
+      { "gradient": "hills", "caption": "Ooty Lake" },
+      { "gradient": "hills", "caption": "Coaker's Walk, Kodaikanal" }
+    ],
+    "gradient": "hills",
+    "relatedPosts": []
+  },
+  {
+    "slug": "singapore-malaysia-explorer",
+    "name": "Singapore & Malaysia Explorer",
+    "location": "Singapore & Kuala Lumpur",
+    "tag": "International",
+    "destinationCategory": "international",
+    "tripTypes": ["family", "group"],
+    "durationDays": 6,
+    "durationNights": 5,
+    "durationBucket": "6-plus",
+    "price": 64999,
+    "priceIsFrom": true,
+    "priceUnit": "per person",
+    "budgetBucket": "30k-plus",
+    "stayType": "4-star hotels, central locations",
+    "transport": "Airport transfers + city tours by AC coach",
+    "meals": "Daily breakfast",
+    "groupSize": "2 to 20 travellers",
+    "shortDescription": "Two of Southeast Asia's most visitor-friendly cities in one trip — theme parks, skyline views and street food.",
+    "inclusions": [
+      "5 nights across Singapore and Kuala Lumpur",
+      "Airport pickup and drop at both cities",
+      "Daily breakfast",
+      "Universal Studios Singapore entry",
+      "Petronas Towers observation deck entry"
+    ],
+    "exclusions": [
+      "International flights",
+      "Visa fees",
+      "Lunches, dinners and personal expenses"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Singapore",
+        "description": "Airport pickup and transfer to hotel. Evening at leisure — Marina Bay and Gardens by the Bay light show recommended."
+      },
+      {
+        "day": 2,
+        "title": "Sentosa and Universal Studios",
+        "description": "Full day at Sentosa Island, including entry to Universal Studios Singapore."
+      },
+      {
+        "day": 3,
+        "title": "Singapore city tour",
+        "description": "Merlion Park, Chinatown, Little India and Orchard Road shopping."
+      },
+      {
+        "day": 4,
+        "title": "Fly to Kuala Lumpur",
+        "description": "Morning flight to Kuala Lumpur, check in, and evening visit to the Petronas Towers."
+      },
+      {
+        "day": 5,
+        "title": "Kuala Lumpur city and Batu Caves",
+        "description": "Visit Batu Caves, KL Tower and Merdeka Square."
+      },
+      {
+        "day": 6,
+        "title": "Departure",
+        "description": "Checkout and airport transfer for your onward flight."
+      }
+    ],
+    "gallery": [
+      { "gradient": "international", "caption": "Marina Bay skyline" },
+      { "gradient": "international", "caption": "Petronas Towers" }
+    ],
+    "gradient": "international",
+    "relatedPosts": []
+  },
+  {
+    "slug": "dubai-desert-city-break",
+    "name": "Dubai Desert & City Break",
+    "location": "Dubai, UAE",
+    "tag": "International",
+    "destinationCategory": "international",
+    "tripTypes": ["honeymoon", "family"],
+    "durationDays": 5,
+    "durationNights": 4,
+    "durationBucket": "4-5",
+    "price": 54999,
+    "priceIsFrom": true,
+    "priceUnit": "per person",
+    "budgetBucket": "30k-plus",
+    "stayType": "4-star hotel, Downtown or Marina",
+    "transport": "Airport transfers + desert safari 4x4",
+    "meals": "Daily breakfast",
+    "groupSize": "2 to 10 travellers",
+    "shortDescription": "Skyline views, a desert safari under the stars, and enough downtime to actually enjoy the trip.",
+    "inclusions": [
+      "4 nights 4-star hotel",
+      "Airport pickup and drop",
+      "Daily breakfast",
+      "Desert safari with BBQ dinner",
+      "Burj Khalifa observation deck entry"
+    ],
+    "exclusions": [
+      "International flights",
+      "Visa fees",
+      "Lunches, dinners (except safari) and personal expenses"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrive Dubai",
+        "description": "Airport pickup and transfer to hotel. Evening at leisure at Dubai Marina."
+      },
+      {
+        "day": 2,
+        "title": "Burj Khalifa and Dubai Mall",
+        "description": "Morning at the Burj Khalifa observation deck, afternoon at Dubai Mall and the Dubai Fountain show at night."
+      },
+      {
+        "day": 3,
+        "title": "Desert safari",
+        "description": "Afternoon 4x4 desert safari with dune bashing, camel rides, and a BBQ dinner under the stars."
+      },
+      {
+        "day": 4,
+        "title": "Old Dubai and Abra ride",
+        "description": "Explore the Gold and Spice Souks, take an abra boat ride across Dubai Creek, and visit the Dubai Museum."
+      },
+      {
+        "day": 5,
+        "title": "Departure",
+        "description": "Checkout and airport transfer for your onward flight."
+      }
+    ],
+    "gallery": [
+      { "gradient": "international", "caption": "Burj Khalifa view" },
+      { "gradient": "international", "caption": "Desert safari dunes" }
+    ],
+    "gradient": "international",
+    "relatedPosts": []
+  }
+]
